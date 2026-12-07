@@ -8,5 +8,5 @@ scipy==1.18.1
 transformers==5.19.0
 opencv-python==5.0.0.93
 numpy==2.5.4
-pillow==12.3.0
+pillow==13.0.0
 yt-dlp==2026.8.19
