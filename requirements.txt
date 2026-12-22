@@ -5,7 +5,7 @@ ultralytics==8.4.177
 lap==0.5.13
 scikit-learn==1.9.1
 scipy==1.18.1
-transformers==5.19.0
+transformers==5.25.0
 opencv-python==5.0.0.93
 numpy==2.5.4
 pillow==12.3.0
